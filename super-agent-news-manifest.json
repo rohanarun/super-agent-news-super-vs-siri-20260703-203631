@@ -1,0 +1,28 @@
+{
+  "citations": [
+    "[appleinsider.com](https://appleinsider.com/articles/26/07/03/siri-ai-is-finally-good-and-apple-is-going-to-with-the-ai-wars)",
+    "[androidauthority.com](https://www.androidauthority.com/siri-ai-vs-gemini-hands-on-comparison-3677330/)",
+    "[androidpolice.com](https://www.androidpolice.com/gemini-has-nothing-to-fear-from-the-new-siri-ai/)",
+    "[easternherald.com](https://easternherald.com/2026/06/09/apple-siri-wwdc-2026-ai-agents-consumer-developer-gap/)",
+    "[blog.google](https://blog.google/technology/ai/introducing-computer-use-gemini-3-5-flash/)"
+  ],
+  "design_plan": "rng=42; AIDA=pass; hero_lines=2-3@1120px; bento_density=grid-auto-flow:dense verified; label_sweep=competitors mentioned; button_contrast=black/white pills OK",
+  "generated_at": "2026-07-03T20:36:38.000992+00:00",
+  "headline": "Super vs Siri \u2014 personal AI agents for real computer work",
+  "site_brief": {
+    "audience": "people comparing Super with Siri",
+    "competitor": "Siri",
+    "goal": "Create a fair but persuasive competitor comparison page for Super vs Siri. Use supplied sources for current facts, avoid fake claims, and make the practical argument that Super is better suited for repeated computer-use work because its cache can lower repeated execution cost.",
+    "kind": "competitor_comparison",
+    "queries": [
+      "Siri AI agent",
+      "Siri AI assistant",
+      "Siri automation",
+      "personal AI agents",
+      "computer use AI agent"
+    ],
+    "slug": "super-vs-siri",
+    "title": "Super vs Siri"
+  },
+  "summary": "Siri is becoming a powerful, deeply embedded assistant across Apple devices, with strong local context and privacy-first design. Super is built for a different job: durable personal AI agents that actually operate computers and reuse a computer-use cache, making repeated workflows faster and cheaper over time."
+}
